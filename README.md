@@ -14,7 +14,7 @@ API REST em Node.js + Express para gerir utilizadores, tarefas, tags e comentár
 ## Autoria
 
 - Nome: Debora Andrade
-- Repositório: https://github.com/DebsAndrade/Projeto-Primeira-API
+- Repositório: https://github.com/DebsAndrade/projeto-M7-backend
 
 ## Instalação e Execução
 
